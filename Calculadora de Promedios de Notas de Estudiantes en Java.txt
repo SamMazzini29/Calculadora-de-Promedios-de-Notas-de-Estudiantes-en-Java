@@ -1,0 +1,98 @@
+Scanner tc = new Scanner (System.in);
+        String n1,n2,m1,m2;
+        int nt1, nt2, nt3;
+        int nm1, nm2, nm3;
+        int p1, p2, pt;
+        int op;
+
+        System.out.println("Ingrese el nombre del estudiante que desee calcular su promedio");
+        n1 = tc.nextLine();
+        System.out.println("Ingrese el nombre del segundo estudiante que desee calcular su promedio");
+        n2 = tc.nextLine();
+        
+        System.out.println("Ingrese las dos materias que desee calcular el promedio");
+                m1= tc.nextLine();
+                m2= tc.nextLine();
+                
+        System.out.println("1.-Para calcular primero el promedio del primer alumno: " +n1);
+        op= tc.nextInt();
+        
+        switch (op) {
+            
+            case 1 -> {
+                System.out.println("Para el alumno: "+n1);
+                
+                System.out.println("Ingrese las notas de la materia: "+ m1);
+                System.out.println("Leccion:");
+                nt1 = tc.nextInt();
+                System.out.println("Tareas");
+                nt2 = tc.nextInt();
+                System.out.println("Actividades");
+                nt3 = tc.nextInt();
+                
+                System.out.println("Ingrese las notas de la materia: "+ m2);
+                System.out.println("Leccion:");
+                nm1= tc.nextInt();
+                System.out.println("Tareas");
+                nm2= tc.nextInt();
+                System.out.println("Actividades");
+                nm3= tc.nextInt();
+                
+                System.out.println("El promedio de cada materia es:");
+                
+                p1= nt1+nt2+nt3;
+                System.out.println("El promedio de la materia "+m1+" es "+p1);
+                
+                p2= nt1+nt2+nt3;
+                System.out.println("El promedio de la materia "+m2+" es "+p2);
+                
+                pt= (p1+p2);
+                pt= pt/2;
+                System.out.println("Su promedio total es: "+pt);
+                
+                if(pt>=6){
+                    System.out.println("Aprobó el año");
+                }else 
+                    System.out.println("Reprobó el año");
+                
+                
+                System.out.println("Para el alumno "+n2);
+                
+                System.out.println("Ingrese las notas de la materia: "+ m1);
+                System.out.println("Leccion");
+                nt1 = tc.nextInt();
+                System.out.println("Tareas");
+                nt2 = tc.nextInt();
+                System.out.println("Actividades");
+                nt3 = tc.nextInt();
+                
+                System.out.println("Ingrese las notas de la materia: "+ m2);
+                System.out.println("Leccion");
+                nm1= tc.nextInt();
+                System.out.println("Tareas");
+                nm2= tc.nextInt();
+                System.out.println("Actividades");
+                nm3= tc.nextInt();
+                
+                System.out.println("El promedio de cada materia es:");
+                
+                p1= nt1+nt2+nt3;
+                System.out.println("El promedio de la materia "+m1+" es "+p1);
+                
+                p2= nt1+nt2+nt3;
+                System.out.println("El promedio de la materia "+m2+" es "+p2);
+                
+                pt= (p1+p2);
+                pt= pt/2;
+                System.out.println("Su promedio total es: "+pt);
+                
+                if(pt>=6){
+                    System.out.println("Aprobó el año");
+                }else 
+                    System.out.println("Reprobó el año");
+            }
+                default -> {
+            }
+        }
+                }
+}
